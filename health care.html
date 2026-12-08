@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Healthcare Information Website</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #f0f9ff;
+}
+
+header {
+    background-color: #087f8c;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background-color: #075985;
+    text-align: center;
+    padding: 15px;
+}
+
+nav button {
+    background-color: white;
+    color: #075985;
+    padding: 12px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+nav button:hover {
+    background-color: #a5f3fc;
+}
+
+.section {
+    display: none;
+    padding: 30px;
+    text-align: center;
+}
+
+#home {
+    display: block;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    width: 260px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px gray;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #087f8c;
+}
+
+form {
+    background-color: white;
+    width: 350px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px gray;
+}
+
+input, textarea {
+    width: 95%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+form button {
+    background-color: #087f8c;
+    color: white;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #075985;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Healthcare Information</h1>
+<p>Your Health Is Our Priority</p>
+</header>
+
+<nav>
+<button onclick="showSection('home')">Home</button>
+<button onclick="showSection('tips')">Health Tips</button>
+<button onclick="showSection('diseases')">Diseases</button>
+<button onclick="showSection('firstaid')">First Aid</button>
+<button onclick="showSection('contact')">Contact</button>
+</nav>
+
+<!-- HOME SECTION -->
+
+<div id="home" class="section">
+
+<h2>Welcome to Healthcare Information</h2>
+
+<img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800"
+width="400" height="230" style="border-radius:10px;max-width:100%;">
+
+<p>
+Healthcare helps people maintain good health and prevent diseases.
+Our website provides basic health information, healthy lifestyle
+tips, common disease awareness and first-aid guidance.
+</p>
+
+<h3>Stay Healthy, Stay Safe!</h3>
+
+</div>
+
+<!-- HEALTH TIPS SECTION -->
+
+<div id="tips" class="section">
+
+<h2>Healthy Lifestyle Tips</h2>
+
+<div class="container">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=500">
+<h3>Healthy Food</h3>
+<p>Eat fruits, vegetables and balanced meals every day.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500">
+<h3>Exercise</h3>
+<p>Exercise regularly to keep your body active and strong.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511295742362-92c96b5e9b4b?w=500">
+<h3>Good Sleep</h3>
+<p>Maintain a regular sleep schedule and get enough rest.</p>
+</div>
+
+</div>
+</div>
+
+<!-- DISEASES SECTION -->
+
+<div id="diseases" class="section">
+
+<h2>Common Diseases Information</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Diabetes</h3>
+<p>A condition that affects how the body controls blood sugar.</p>
+<p>Prevention: Healthy food, exercise and regular health checkups.</p>
+</div>
+
+<div class="card">
+<h3>Hypertension</h3>
+<p>Hypertension means high blood pressure.</p>
+<p>Prevention: Reduce excess salt, exercise and monitor blood pressure.</p>
+</div>
+
+<div class="card">
+<h3>Common Cold</h3>
+<p>A common viral infection affecting the nose and throat.</p>
+<p>Care: Rest, fluids and good hygiene.</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- FIRST AID SECTION -->
+
+<div id="firstaid" class="section">
+
+<h2>Basic First Aid Information</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Minor Cuts</h3>
+<p>Wash hands, gently clean the wound and cover it with a clean dressing.</p>
+</div>
+
+<div class="card">
+<h3>Minor Burns</h3>
+<p>Cool the burn under cool running water for 20 minutes. Do not apply ice.</p>
+</div>
+
+<div class="card">
+<h3>Emergency</h3>
+<p>For serious injuries or breathing difficulties, seek emergency medical help immediately.</p>
+</div>
+
+</div>
+
+<p><b>Emergency Number (India): 112</b></p>
+
+</div>
+
+<!-- CONTACT SECTION -->
+
+<div id="contact" class="section">
+
+<h2>Contact Us</h2>
+
+<form onsubmit="sendMessage(event)">
+
+<input type="text" placeholder="Enter Your Name" required>
+
+<input type="email" placeholder="Enter Your Email" required>
+
+<textarea placeholder="Enter Your Message" required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+<p>Email: healthcare@example.com</p>
+<p>Phone: 9876543210</p>
+
+</div>
+
+<footer>
+<p>© 2027 Healthcare Information Website</p>
+<p>Stay Healthy and Take Care!</p>
+</footer>
+
+<script>
+
+function showSection(id) {
+
+    let sections = document.querySelectorAll(".section");
+
+    sections.forEach(function(section) {
+        section.style.display = "none";
+    });
+
+    document.getElementById(id).style.display = "block";
+}
+
+function sendMessage(event) {
+    event.preventDefault();
+    alert("Your message has been submitted successfully!");
+    event.target.reset();
+}
+
+</script>
+
+</body>
+</html>
